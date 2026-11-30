@@ -93,6 +93,10 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:col
 .timeline li::before{content:"";position:absolute;left:-5px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--sage)}
 .timeline b{font-family:var(--f-display);font-size:1.25rem;color:var(--sage);font-variant-numeric:tabular-nums;margin-right:6px}
 .about p + p{margin-top:14px}
+.about-head{display:flex;flex-direction:column;align-items:flex-start;gap:22px}
+.portrait{margin:0;flex:0 0 auto;width:180px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 0 0 4px var(--paper-2),0 0 0 5px var(--gold)}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:371/464;object-fit:cover}
+@media (max-width:520px){.about-head{gap:18px}.portrait{width:150px}}
 
 /* tarifs + contact */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:28px}
@@ -351,8 +355,13 @@ footer .wrap{display:grid;gap:8px}
   <section class="band" id="virginie">
     <div class="wrap section about">
       <div>
-        <p class="hand">Qui suis-je</p>
-        <h2 style="margin-top:8px">Virginie Gorczinski-Petit</h2>
+        <div class="about-head">
+          <figure class="portrait"><img src="images/virginie.jpg" width="371" height="464" alt="Portrait de Virginie Gorczinski-Petit, praticienne en soins énergétiques" loading="lazy"></figure>
+          <div>
+            <p class="hand">Qui suis-je</p>
+            <h2 style="margin-top:8px">Virginie Gorczinski-Petit</h2>
+          </div>
+        </div>
         <p style="margin-top:16px">Infirmière puis puéricultrice, j'ai passé plus de vingt ans auprès des bébés et des enfants, à l'hôpital puis en crèche. C'est là que j'ai découvert la réflexologie plantaire, pour soulager les petits maux des tout-petits.</p>
         <p>Praticienne en soins énergétiques depuis 2019 et passeuse de lieux, toujours formée en présentiel, j'accompagne aujourd'hui les personnes de tous âges, et leurs animaux, vers la détente et le lâcher-prise.</p>
         <p><span class="hand" style="font-size:1.4rem">Namasté + zen = Namazen</span></p>

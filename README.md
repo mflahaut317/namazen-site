@@ -17,7 +17,7 @@ Site en ligne : https://namazen59.fr
 ## À compléter
 
 - Tarifs : volontairement « sur demande » partout.
-- Photos : ajouter une photo de Virginie (le cabinet est déjà en photo).
+- Photos : portrait de Virginie dans « Qui suis-je » (`images/virginie.jpg`), à remplacer par une photo pro si possible.
 
 ## Pages des soins
 
